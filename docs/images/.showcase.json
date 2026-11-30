@@ -1,0 +1,68 @@
+{
+ "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
+ "fingerprint": "2cec7954d8eb9d7276bebb348ff1e2cec363ffbcdf317e4b81b13c44622ba73a",
+ "inputs": {
+  "description": "Official KiCad 3D model libraries for rendering and MCAD integration",
+  "icon_sha256": "022ee7edda6b2bdddce4d38a5813b22992b4e5693fe7e7630c1b10b098f760ac",
+  "language": null,
+  "license": "NOASSERTION",
+  "override_sha256": null,
+  "owner": "CompleteTech-Hardware",
+  "repo": "kicad-packages3D",
+  "topics": [],
+  "type": "fork",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 159220,
+   "chips": [
+    {
+     "box": [
+      520,
+      240.2,
+      122.4,
+      38
+     ],
+     "kind": "key",
+     "source": "cli",
+     "text": "Hardware"
+    },
+    {
+     "box": [
+      654.4,
+      240.2,
+      128.4,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "3D models"
+    },
+    {
+     "box": [
+      794.8,
+      240.2,
+      87.8,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "MCAD"
+    }
+   ],
+   "fingerprint": "2cec7954d8eb9d7276bebb348ff1e2cec363ffbcdf317e4b81b13c44622ba73a",
+   "icon_source": "cli",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1432408989,
+   "scale": 2,
+   "sha256": "cf40a3e6ff24ea6c9d14f4386130bd5ebff7b41b8ee7e63f6bb97cf44a2824c7"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
